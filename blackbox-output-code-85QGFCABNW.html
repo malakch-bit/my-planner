@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Productivity Hub</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1 id="welcome-message">Welcome to Your Productivity Hub</h1>
+        <div class="personalization">
+            <input type="text" id="user-name" placeholder="Enter your name">
+            <button id="save-name">Save Name</button>
+        </div>
+        <div class="theme-switcher">
+            <button class="theme-btn active" data-theme="soft-focus">Soft Focus</button>
+            <button class="theme-btn" data-theme="deep-work">Deep Work</button>
+            <button class="theme-btn" data-theme="creative-glow">Creative Glow</button>
+        </div>
+    </header>
+
+    <main>
+        <section id="daily-focus">
+            <h2>Daily Focus Dashboard</h2>
+            <div id="main-priority">
+                <h3>Main Priority of the Day</h3>
+                <input type="text" id="priority-input" placeholder="Set your main priority">
+                <button id="save-priority">Save</button>
+                <p id="current-priority"></p>
+            </div>
+            <div id="today-tasks">
+                <h3>Today's Tasks</h3>
+                <ul id="task-list"></ul>
+                <input type="text" id="new-task" placeholder="Add a new task">
+                <button id="add-task">Add Task</button>
+            </div>
+            <div id="progress-bar">
+                <h3>Progress</h3>
+                <div class="progress-container">
+                    <div class="progress-fill" id="progress-fill"></div>
+                </div>
+                <p id="progress-text">0% Complete</p>
+            </div>
+        </section>
+
+        <section id="weekly-planner">
+            <h2>Weekly Planner</h2>
+            <div id="weekly-goals">
+                <h3>Weekly Goals</h3>
+                <textarea id="goals-input" placeholder="Set your weekly goals"></textarea>
+                <button id="save-goals">Save Goals</button>
+                <p id="current-goals"></p>
+            </div>
+            <div id="day-planner">
+                <h3>Tasks by Day</h3>
+                <select id="day-select">
+                    <option value="monday">Monday</option>
+                    <option value="tuesday">Tuesday</option>
+                    <option value="wednesday">Wednesday</option>
+                    <option value="thursday">Thursday</option>
+                    <option value="friday">Friday</option>
+                    <option value="saturday">Saturday</option>
+                    <option value="sunday">Sunday</option>
+                </select>
+                <ul id="day-task-list"></ul>
+                <input type="text" id="new-day-task" placeholder="Add task for selected day">
+                <button id="add-day-task">Add Task</button>
+            </div>
+        </section>
+
+        <section id="learning-vault">
+            <h2>Learning Vault</h2>
+            <div id="note-list"></div>
+            <div id="add-note">
+                <input type="text" id="note-title" placeholder="Note Title">
+                <select id="note-category">
+                    <option value="coding">Coding</option>
+                    <option value="languages">Languages</option>
+                    <option value="ideas">Ideas</option>
+                    <option value="reflections">Reflections</option>
+                </select>
+                <textarea id="note-content" placeholder="Note Content"></textarea>
+                <button id="save-note">Save Note</button>
+            </div>
+        </section>
+
+        <section id="discoveries-hub">
+            <h2>Discoveries Hub</h2>
+            <div id="discovery-list"></div>
+            <div id="add-discovery">
+                <input type="text" id="discovery-name" placeholder="Name (App, Tool, Book, Idea)">
+                <textarea id="discovery-desc" placeholder="Short Description"></textarea>
+                <input type="url" id="discovery-link" placeholder="Optional Link">
+                <select id="discovery-rating">
+                    <option value="1">1 Star</option>
+                    <option value="2">2 Stars</option>
+                    <option value="3">3 Stars</option>
+                    <option value="4">4 Stars</option>
+                    <option value="5">5 Stars</option>
+                </select>
+                <button id="save-discovery">Save Discovery</button>
+            </div>
+        </section>
+
+        <section id="reflection-space">
+            <h2>Reflection Space</h2>
+            <textarea id="reflection-input" placeholder="Write your weekly reflections here"></textarea>
+            <button id="save-reflection">Save Reflection</button>
+            <p id="current-reflection"></p>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
